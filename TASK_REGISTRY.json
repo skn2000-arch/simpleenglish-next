@@ -4,6 +4,16 @@
   "created_at": "2026-08-01",
   "source_of_truth": "Google Drive",
   "total_planned_tasks": 70,
+  "phases": [
+    {
+      "id": "PHASE_PRE_INIT",
+      "status": "CLOSED"
+    },
+    {
+      "id": "PHASE_00",
+      "status": "OPEN"
+    }
+  ],
   "tasks": [
     {
       "id": "TASK_000",
@@ -11,6 +21,7 @@
       "title": "Create project and prepare engineering environment",
       "status": "DONE",
       "priority": "CRITICAL",
+      "verification": "PASS",
       "acceptance": [
         "Drive structure exists",
         "Original project is recorded",
@@ -25,6 +36,26 @@
       ]
     },
     {
+      "id": "TASK_000A",
+      "phase": "PRE-INIT",
+      "title": "Final synchronization, backup, and verification closure for TASK_000",
+      "status": "PASS",
+      "priority": "CRITICAL",
+      "verification": "PASS",
+      "public_head": "e267da612c417ffb50e5a2a7c0b1c8b2bc26fe1f",
+      "private_head": "f2663fb64712c5bcd21e7d314d17ad0a03d0a8ee",
+      "artifacts": "Google Drive evidence pack"
+    },
+    {
+      "id": "TASK_000B",
+      "phase": "PRE-INIT",
+      "title": "Close public Google Drive access and clean conflicting backup artifacts",
+      "status": "PASS",
+      "priority": "CRITICAL",
+      "verification": "PASS",
+      "completed": "backup_namespace_cleanup_and_permission_closure"
+    },
+    {
       "id": "TASK_001",
       "phase": "00",
       "title": "Baseline upstream repository snapshot",
@@ -34,14 +65,16 @@
       "baseline_commit": "379728b51981b6d2ee1de0f201164483a9648972",
       "baseline_tree": "afe233dfb2924bd4ab5d0bf84f1fa87616f4c5cf",
       "drift_status": "NO_DRIFT",
-      "source_imported": false
+      "source_imported": false,
+      "upstream_code_executed": false
     },
     {
       "id": "TASK_002",
       "phase": "00",
       "title": "Define imported component inventory",
       "status": "PLANNED",
-      "priority": "HIGH"
+      "priority": "HIGH",
+      "authorization": "NOT_AUTHORIZED"
     },
     {
       "id": "TASK_003",
