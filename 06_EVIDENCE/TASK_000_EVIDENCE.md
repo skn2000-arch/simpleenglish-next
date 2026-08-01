@@ -39,7 +39,13 @@ D1DA821610CFA23185947F3672EFB4C106B3A4C1C26759CE1D9B8F41DF2B192B  simpleenglish-
 693770B5BC189DEE2482000F66E2967968867D1122505CCF9789E732953DEC86  simpleenglish-next-task000.bundle
 ```
 
-GitHub status:
+GitHub repositories:
 
-GitHub CLI is installed, but authentication is not complete.
+- Public: https://github.com/skn2000-arch/simpleenglish-next
+- Private: https://github.com/skn2000-arch/simpleenglish-next-private
 
+Private initialization commit:
+`f2663fb64712c5bcd21e7d314d17ad0a03d0a8ee`
+
+Final local commit after this evidence file is updated records GitHub creation
+status and Drive evidence.

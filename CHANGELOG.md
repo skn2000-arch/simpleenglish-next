@@ -7,5 +7,5 @@
 - Added governance, phase registry, task registry, ADR, baseline, and restore
   documents.
 - Created Google Drive project folder structure.
-- Recorded GitHub repository creation as blocked by available tooling.
-
+- Created public GitHub repository and pushed `main`.
+- Created private GitHub repository.

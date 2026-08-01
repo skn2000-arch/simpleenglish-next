@@ -9,7 +9,7 @@
       "id": "TASK_000",
       "phase": "PRE-INIT",
       "title": "Create project and prepare engineering environment",
-      "status": "DONE_LOCAL_DRIVE_CREATED_GITHUB_REPOS_BLOCKED",
+      "status": "DONE",
       "priority": "CRITICAL",
       "acceptance": [
         "Drive structure exists",
@@ -77,4 +77,3 @@
     "acceptance_changes_require_new_task_version": true
   }
 }
-
