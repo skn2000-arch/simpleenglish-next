@@ -1,0 +1,80 @@
+{
+  "project": "SimpleEnglish Next",
+  "registry_version": 1,
+  "created_at": "2026-08-01",
+  "source_of_truth": "Google Drive",
+  "total_planned_tasks": 70,
+  "tasks": [
+    {
+      "id": "TASK_000",
+      "phase": "PRE-INIT",
+      "title": "Create project and prepare engineering environment",
+      "status": "DONE_LOCAL_DRIVE_CREATED_GITHUB_REPOS_BLOCKED",
+      "priority": "CRITICAL",
+      "acceptance": [
+        "Drive structure exists",
+        "Original project is recorded",
+        "Architecture documentation exists",
+        "Governance documentation exists",
+        "ADR exists",
+        "Phase registry exists",
+        "Task registry exists",
+        "Task template exists",
+        "Public/private boundaries are defined",
+        "Backup and restore rules are defined"
+      ]
+    },
+    {
+      "id": "TASK_001",
+      "phase": "00",
+      "title": "Baseline upstream repository snapshot",
+      "status": "READY",
+      "priority": "CRITICAL"
+    },
+    {
+      "id": "TASK_002",
+      "phase": "00",
+      "title": "Define imported component inventory",
+      "status": "PLANNED",
+      "priority": "HIGH"
+    },
+    {
+      "id": "TASK_003",
+      "phase": "00",
+      "title": "Define public package skeleton",
+      "status": "PLANNED",
+      "priority": "HIGH"
+    },
+    {
+      "id": "TASK_004",
+      "phase": "00",
+      "title": "Define CI baseline",
+      "status": "PLANNED",
+      "priority": "HIGH"
+    },
+    {
+      "id": "TASK_005",
+      "phase": "00",
+      "title": "Create restore test procedure",
+      "status": "PLANNED",
+      "priority": "HIGH"
+    }
+  ],
+  "task_allocation": {
+    "00": 8,
+    "01": 10,
+    "02": 8,
+    "03": 10,
+    "04": 8,
+    "05": 8,
+    "06": 8,
+    "07": 5,
+    "08": 5
+  },
+  "rules": {
+    "codex_requires_task": true,
+    "architecture_changes_require_adr": true,
+    "acceptance_changes_require_new_task_version": true
+  }
+}
+

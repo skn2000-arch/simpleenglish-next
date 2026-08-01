@@ -1,0 +1,29 @@
+name: TASK 000 Baseline
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required files
+        run: |
+          test -f README.md
+          test -f ARCHITECTURE.md
+          test -f GOVERNANCE.md
+          test -f PHASE_REGISTRY.md
+          test -f TASK_REGISTRY.json
+          test -f TASK_TEMPLATE.md
+          test -f MANIFEST.md
+          test -f ROADMAP.md
+          test -f CHANGELOG.md
+          test -f NOTICE
+          test -f LICENSE
+          test -f THIRD_PARTY_NOTICES.md
+
