@@ -28,8 +28,13 @@
       "id": "TASK_001",
       "phase": "00",
       "title": "Baseline upstream repository snapshot",
-      "status": "READY",
-      "priority": "CRITICAL"
+      "status": "IMPLEMENTED",
+      "priority": "CRITICAL",
+      "verification": "READY_FOR_FINAL_REVIEW",
+      "baseline_commit": "379728b51981b6d2ee1de0f201164483a9648972",
+      "baseline_tree": "afe233dfb2924bd4ab5d0bf84f1fa87616f4c5cf",
+      "drift_status": "NO_DRIFT",
+      "source_imported": false
     },
     {
       "id": "TASK_002",

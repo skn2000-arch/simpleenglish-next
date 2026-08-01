@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "repository": "AminBlg/SimpleEnglish",
+  "repository_url": "https://github.com/AminBlg/SimpleEnglish",
+  "clone_url": "https://github.com/AminBlg/SimpleEnglish.git",
+  "default_branch_at_observation": "main",
+  "baseline_commit": "379728b51981b6d2ee1de0f201164483a9648972",
+  "baseline_tree": "afe233dfb2924bd4ab5d0bf84f1fa87616f4c5cf",
+  "baseline_ref": "task001-baseline",
+  "baseline_status": "FROZEN",
+  "current_upstream_head": "379728b51981b6d2ee1de0f201164483a9648972",
+  "merge_base": "379728b51981b6d2ee1de0f201164483a9648972",
+  "drift_status": "NO_DRIFT",
+  "observed_at_utc": "2026-08-01T18:35:12Z",
+  "upstream_visibility": "public",
+  "upstream_is_fork": false,
+  "upstream_is_archived": false,
+  "upstream_is_disabled": false,
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 AminBlg",
+  "source_imported": false,
+  "upstream_code_executed": false
+}
